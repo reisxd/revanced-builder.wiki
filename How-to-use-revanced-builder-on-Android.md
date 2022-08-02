@@ -7,7 +7,7 @@ termux-setup-storage
 pkg update
 pkg install wget nodejs-lts openjdk-17 -y
 wget https://github.com/reisxd/revanced-builder/archive/refs/heads/android-gui.zip
-unzip cli.zip
+unzip android-gui.zip
 cd revanced-builder-android-gui
 npm i
 node .
@@ -20,7 +20,7 @@ If you wan't to reinstall it, heres the commands you need to run:
 rm -r revanced-builder-android-gui/
 rm cli.zip
 wget https://github.com/reisxd/revanced-builder/archive/refs/heads/android-gui.zip
-unzip cli.zip
+unzip android-gui.zip
 cd revanced-builder-android-gui
 npm i
 node .
