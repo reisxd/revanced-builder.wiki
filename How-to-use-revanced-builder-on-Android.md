@@ -6,20 +6,22 @@ After that, you have to run these commands:
 termux-setup-storage
 pkg update
 pkg install wget nodejs-lts openjdk-17 -y
-wget https://github.com/reisxd/revanced-builder/archive/refs/heads/cli.zip
+wget https://github.com/reisxd/revanced-builder/archive/refs/heads/android-gui.zip
 unzip cli.zip
-cd revanced-builder-cli
+cd revanced-builder-android-gui
 npm i
 node .
 ```
 
+After running `node .`, open up `http://localhost:8080` in your browser!
+
 If you wan't to reinstall it, heres the commands you need to run: 
 ```bash
-rm -r revanced-builder-cli/
+rm -r revanced-builder-android-gui/
 rm cli.zip
-wget https://github.com/reisxd/revanced-builder/archive/refs/heads/cli.zip
+wget https://github.com/reisxd/revanced-builder/archive/refs/heads/android-gui.zip
 unzip cli.zip
-cd revanced-builder-cli
+cd revanced-builder-android-gui
 npm i
 node .
 ```
