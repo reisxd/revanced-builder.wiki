@@ -15,7 +15,7 @@ node .
 
 After running `node .`, open up `http://localhost:8080` in your browser!
 
-If you wan't to reinstall it, heres the commands you need to run: 
+If you want to reinstall it, heres the commands you need to run: 
 ```bash
 rm -r revanced-builder-android-gui/
 rm android-gui.zip
