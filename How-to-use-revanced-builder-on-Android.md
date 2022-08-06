@@ -18,7 +18,7 @@ After running `node .`, open up `http://localhost:8080` in your browser!
 If you want to reinstall it, here's the commands you need to run: 
 ```bash
 rm -r revanced-builder-main/
-rm android-gui.zip
+rm main.zip
 wget https://github.com/reisxd/revanced-builder/archive/refs/heads/main.zip
 unzip main.zip
 cd revanced-builder-main
