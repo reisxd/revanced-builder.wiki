@@ -1,3 +1,10 @@
+NOTE: If you want to run Builder without reinstalling, use this:
+```bash
+cd
+cd revanced-builder-main
+node .
+```
+
 Firstly, you have to install Termux. To do this, you have to install [F-Droid](https://f-droid.org/).
 
 After that, you have to run these commands:
@@ -13,7 +20,7 @@ npm i
 node .
 ```
 
-After running `node .`, open up `http://localhost:8080` in your browser!
+After running `node .`, it should open up your browser!
 
 If you want to reinstall it, here's the commands you need to run: 
 ```bash
