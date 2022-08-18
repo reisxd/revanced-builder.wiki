@@ -1,39 +1,21 @@
-NOTE: If you want to run Builder without reinstalling, use this:
-```bash
-cd
-cd revanced-builder-main
-node .
-```
+Thanks to @shrihanDev, now theres an automatic script!
 
 Firstly, you have to install Termux. To do this, you have to install [F-Droid](https://f-droid.org/).
 
 After that, you have to run these commands:
 
 ```bash
-termux-setup-storage
-pkg update
-pkg install wget nodejs-lts openjdk-17 -y
-wget https://github.com/reisxd/revanced-builder/archive/refs/heads/main.zip
-unzip main.zip
-cd revanced-builder-main
-npm i
-node .
+curl -sLo revanced-builder.sh https://raw.githubusercontent.com/reisxd/revanced-builder/main/android-interface.sh
+chmod +x revanced-builder.sh
+./revanced-builder.sh
 ```
 
-After running `node .`, it should open up your browser!
+After running `./revanced-builder.sh`, it should start installing!
 
-If you want to reinstall it, here's the commands you need to run: 
-```bash
-rm -r revanced-builder-main/
-rm main.zip
-wget https://github.com/reisxd/revanced-builder/archive/refs/heads/main.zip
-unzip main.zip
-cd revanced-builder-main
-npm i
-node .
-```
-After running `node .`, revanced-builder will install aapt2. 
+If you want to run it in the future, just run `./revanced-builder.sh` again.
 
-If you want to use the old CLI, change `main` with `cli` for every line.
+For updating, use `./revanced-builder.sh update` and for reinstalling, use `./revanced-builder.sh reinstall.`
+
+If you want to see other commands, use `./revanced-builder.sh help`
 
 You now can build ReVanced with revanced-builder!
