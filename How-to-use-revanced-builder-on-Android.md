@@ -14,7 +14,7 @@ After running `./revanced-builder.sh`, it should start installing!
 
 If you want to run it in the future, just run `./revanced-builder.sh` again.
 
-For updating, use `./revanced-builder.sh update` and for reinstalling, use `./revanced-builder.sh reinstall.`
+For updating, use `./revanced-builder.sh update` and for reinstalling, use `./revanced-builder.sh reinstall` (they both do different things).
 
 If you want to see other commands, use `./revanced-builder.sh help`
 
