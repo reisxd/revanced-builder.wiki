@@ -1,3 +1,5 @@
+# Warning: Very old guide, it's from the v1 days.
+
 After you download it, double click the executable file.
 
 There'll be a UI telling you to exclude some patches you don't want. You can exclude some of them or not!
